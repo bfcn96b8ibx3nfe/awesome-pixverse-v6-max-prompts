@@ -34,7 +34,7 @@ PixVerse V6 Max is PixVerse V6 Max for high-motion cinematic video.
 
 - **140** prompts in this collection
 - **7** Category
-- Last updated: 2026-12-23
+- Last updated: 2026-12-24
 - apimart.ai/model/pixverse-v6-max
 
 ## Browse by Category
